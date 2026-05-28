@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeHer - Women Safety App 💗</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">SafeHer 💗</div>
+            <div class="status-badge"><i class="fas fa-shield-alt"></i> Protected</div>
+        </header>
+
+        <main class="main-content">
+            <div class="sos-container">
+                <button id="sos-btn" class="sos-button">
+                    <span>SOS</span>
+                </button>
+                <p class="sos-instruction">Tap in emergency. Long press to cancel.</p>
+            </div>
+
+            <section class="quick-actions">
+                <button class="action-card" id="fake-call-btn">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>Fake Call</span>
+                </button>
+                <button class="action-card" id="share-loc-btn">
+                    <i class="fas fa-share-location"></i>
+                    <span>Share Location</span>
+                </button>
+                <button class="action-card" id="siren-btn">
+                    <i class="fas fa-volume-up"></i>
+                    <span>Siren Alarm</span>
+                </button>
+            </section>
+
+            <section class="contacts-section">
+                <h3><i class="fas fa-users"></i> Trusted Contacts</h3>
+                <div class="contacts-list" id="contacts-container">
+                    </div>
+                <button class="add-contact-btn" id="add-contact-btn">
+                    <i class="fas fa-plus"></i> Add Trusted Contact
+                </button>
+            </section>
+        </main>
+
+        <nav class="bottom-nav">
+            <a href="#" class="nav-item active"><i class="fas fa-home"></i><span>Home</span></a>
+            <a href="#" class="nav-item"><i class="fas fa-map-marker-alt"></i><span>Safe Map</span></a>
+            <a href="#" class="nav-item"><i class="fas fa-phone-square-alt"></i><span>Helplines</span></a>
+            <a href="#" class="nav-item"><i class="fas fa-cog"></i><span>Settings</span></a>
+        </nav>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
